@@ -1,0 +1,5 @@
+[
+{"kind":"presale","lawd":"26260","umd":"낙민동","apt":"동래 반도 유보라","aptSeq":"","jibun":"76-1","dong":"","date":"2026-12-01","area":84.9897,"floor":"7","price":696000000,"cancelled":false,"cancel_date":"","direct":true,"ownership":"","first_seen":"2026-12-04T11:44"},
+{"kind":"presale","lawd":"26260","umd":"명륜동","apt":"동래사적공원 대광로제비앙","aptSeq":"","jibun":"산36","dong":"","date":"2026-12-02","area":136.9995,"floor":"16","price":1241410000,"cancelled":false,"cancel_date":"","direct":true,"ownership":"","first_seen":"2026-12-04T11:44"},
+{"kind":"presale","lawd":"26290","umd":"우암동","apt":"해링턴 마레","aptSeq":"","jibun":"198-3","dong":"","date":"2026-12-02","area":73.4559,"floor":"6","price":682440000,"cancelled":false,"cancel_date":"","direct":false,"ownership":"","first_seen":"2026-12-04T11:44"}
+]
