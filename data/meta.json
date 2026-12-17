@@ -1,11 +1,18 @@
 {
- "last_run": "2026-12-15T01:39",
+ "last_run": "2026-12-17T16:56",
  "baseline_kinds": [],
- "new_count": 366,
+ "new_count": 599,
  "months": [
   "202610",
   "202611",
   "202612"
  ],
- "failures": []
+ "failures": [
+  {
+   "kind": "매매",
+   "gu": "남구",
+   "ym": "202611",
+   "error": "네트워크 오류(3회 시도): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  }
+ ]
 }
